@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:1e3a5f,100:0ea5e9&height=260&section=header&text=KAEL&fontSize=90&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Developer%20%7C%20Game%20Maker%20%7C%20Lifelong%20Learner&descSize=20&descAlignY=66&descColor=e2e8f0" width="100%" alt="banner"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f172a,50:1e3a5f,100:0ea5e9&height=260&section=header&text=JIKEL&fontSize=90&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Developer%20%7C%20Game%20Maker%20%7C%20Lifelong%20Learner&descSize=20&descAlignY=66&descColor=e2e8f0" width="100%" alt="banner"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&height=40&lines=Turning+ideas+into+working+code;Building+systems+that+talk+to+each+other;Learning+something+new+every+day;Based+in+Indonesia" alt="typing"/>
 
@@ -95,19 +95,7 @@ I enjoy building things from scratch, especially projects made of many custom sy
 
 </div>
 
-<br/>
 
-## Featured Projects
-
-| Project | Description | Tech |
-|:--------|:------------|:-----|
-| **Project One** | Short description of your first project | `Luau` `Node.js` |
-| **Project Two** | Short description of your second project | `JavaScript` `Express` |
-| **Project Three** | Short description of your third project | `Python` `Git` |
-
-> Replace the rows above with your real projects, or remove this section until you are ready.
-
-<br/>
 
 ## Connect With Me
 
